@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faça seu Pedido - Pizzaria Delícia</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Menu de navegação -->
+    <nav class="navbar navbar-expand-md menu navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="Home.html">
+                Pizzaria Delícia
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-toggle="collapse" data-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="Home.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="Cardapio.html">Cardápio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="SobreNois.html">Sobre Nós</a>
+                    </li>
+
+                    <li class="nav-item active">
+                        <a class="nav-link" href="Cadastro.html">Cadastro</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Área principal -->
+    <main class="container cadastro-container">
+
+        <div class="cadastro-header">
+            <span class="cadastro-tag">PIZZARIA DELÍCIA</span>
+            <h1>Faça seu pedido</h1>
+            <p>Preencha seus dados e escolha sua pizza favorita!</p>
+        </div>
+
+        <div class="cadastro-card">
+
+            <form>
+
+                <h3 class="form-title">Seus dados</h3>
+
+                <div class="form-group">
+                    <label for="nome">Nome completo</label>
+                    <input type="text" id="nome"
+                        class="form-control"
+                        placeholder="Digite seu nome"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="endereco">Endereço</label>
+                    <input type="text" id="endereco"
+                        class="form-control"
+                        placeholder="Digite seu endereço"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="telefone">Telefone</label>
+                    <input type="tel" id="telefone"
+                        class="form-control"
+                        placeholder="(00) 00000-0000"
+                        required>
+                </div>
+
+                <div class="form-divider"></div>
+
+                <h3 class="form-title">Seu pedido</h3>
+
+                <div class="form-group">
+                    <label for="pizza">Escolha sua pizza</label>
+                    <select id="pizza" class="form-control" required>
+                        <option value="">Selecione uma opção</option>
+                        <option value="Pizza Margherita">Pizza Margherita</option>
+                        <option value="Pizza Calabresa">Pizza Calabresa</option>
+                        <option value="Pizza Quatro Queijos">Pizza Quatro Queijos</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn btn-pedido btn-block">
+                    Fazer Pedido
+                </button>
+
+            </form>
+        </div>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="footer text-center">
+        <p>Todos os direitos reservados &copy; Pizzaria Delícia</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.10.2/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+</body>
+</html>

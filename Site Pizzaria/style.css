@@ -1,0 +1,368 @@
+
+/* =====================================
+   1. CONFIGURAÇÕES GERAIS
+===================================== */
+
+:root {
+    --vermelho: #a51f27;
+    --vermelho-escuro: #74151c;
+    --dourado: #d6a34a;
+    --creme: #fff8ed;
+    --branco: #ffffff;
+    --grafite: #252323;
+    --cinza: #77716d;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--creme);
+    color: var(--grafite);
+}
+
+h1, h2, h3 {
+    color: var(--vermelho-escuro);
+    font-weight: bold;
+}
+
+p {
+    line-height: 1.6;
+}
+
+/* =====================================
+   2. MENU DE NAVEGAÇÃO - TODAS AS TELAS
+===================================== */
+
+.menu {
+    background-color: var(--vermelho-escuro);
+    padding: 15px 0;
+}
+
+.menu .navbar-brand {
+    color: var(--branco);
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.menu .nav-link {
+    color: var(--branco) !important;
+    font-weight: bold;
+    margin-left: 15px;
+    transition: 0.3s;
+}
+
+.menu .nav-link:hover,
+.menu .nav-item.active .nav-link {
+    color: var(--dourado) !important;
+}
+
+/* =====================================
+   3. TÍTULOS E SEÇÕES - TODAS AS TELAS
+===================================== */
+
+.section-title {
+    text-align: center;
+    color: var(--vermelho-escuro);
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 35px;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 4px;
+    background-color: var(--dourado);
+    margin: 12px auto;
+    border-radius: 5px;
+}
+
+/* =====================================
+   4. HOME
+===================================== */
+
+.hero {
+    background-color: var(--vermelho-escuro);
+    color: var(--branco);
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.hero h1 {
+    color: var(--branco);
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: var(--creme);
+}
+
+.hero .btn {
+    background-color: var(--dourado);
+    color: var(--grafite);
+    font-weight: bold;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    margin-top: 20px;
+}
+
+.hero .btn:hover {
+    background-color: var(--branco);
+}
+
+/* =====================================
+   5. CARDS DE PIZZAS E PRODUTOS
+===================================== */
+
+.pizza-card {
+    background-color: var(--branco);
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.pizza-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.13);
+}
+
+.pizza-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.pizza-card .card-body {
+    padding: 20px;
+}
+
+.pizza-card .card-title {
+    color: var(--vermelho-escuro);
+    font-weight: bold;
+}
+
+.pizza-card .card-text {
+    color: var(--cinza);
+}
+
+/* =====================================
+   6. CARDÁPIO
+===================================== */
+
+.menu-hero {
+    background-color: var(--vermelho-escuro);
+    color: var(--branco);
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.menu-hero h1 {
+    color: var(--branco);
+    font-size: 38px;
+}
+
+.menu-hero p {
+    color: var(--creme);
+}
+
+.menu-section {
+    padding: 45px 0;
+}
+
+.menu-section:nth-child(even) {
+    background-color: #f5eadc;
+}
+
+.drinks-section {
+    background-color: var(--creme);
+}
+
+/* =====================================
+   7. SOBRE NÓS
+===================================== */
+
+.sobre-section {
+    padding: 60px 0;
+}
+
+.sobre-section h2 {
+    margin-bottom: 20px;
+}
+
+.sobre-section p {
+    color: var(--cinza);
+    font-size: 16px;
+    text-align: justify;
+}
+
+.sobre-image {
+    width: 100%;
+    border-radius: 12px;
+    object-fit: cover;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.10);
+}
+
+/* =====================================
+   8. CADASTRO E FORMULÁRIOS
+===================================== */
+
+.cadastro-container {
+    max-width: 850px;
+    padding-top: 55px;
+    padding-bottom: 55px;
+}
+
+.cadastro-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.cadastro-tag {
+    color: var(--dourado);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.cadastro-header h1 {
+    color: var(--vermelho-escuro);
+    font-size: 36px;
+    margin-top: 10px;
+}
+
+.cadastro-header p {
+    color: var(--cinza);
+}
+
+.cadastro-card {
+    background-color: var(--branco);
+    padding: 40px;
+    border-radius: 15px;
+    border-top: 5px solid var(--dourado);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+.form-title {
+    color: var(--vermelho-escuro);
+    font-size: 21px;
+    margin-bottom: 25px;
+}
+
+.cadastro-card label {
+    color: var(--grafite);
+    font-weight: bold;
+}
+
+.cadastro-card .form-control {
+    height: 46px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+}
+
+.cadastro-card .form-control:focus {
+    border-color: var(--dourado);
+    box-shadow: 0 0 0 3px rgba(214,163,74,0.15);
+}
+
+.form-divider {
+    height: 1px;
+    background-color: #eee;
+    margin: 30px 0;
+}
+
+/* =====================================
+   9. BOTÕES
+===================================== */
+
+.btn-pedido,
+.btn-pizzaria {
+    background-color: var(--vermelho);
+    color: var(--branco);
+    font-weight: bold;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+.btn-pedido:hover,
+.btn-pizzaria:hover {
+    background-color: var(--vermelho-escuro);
+    color: var(--branco);
+    transform: translateY(-2px);
+}
+
+/* =====================================
+   10. RODAPÉ - TODAS AS TELAS
+===================================== */
+
+.footer {
+    background-color: var(--vermelho-escuro);
+    color: var(--branco);
+    text-align: center;
+    padding: 22px;
+    margin-top: 30px;
+}
+
+.footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* =====================================
+   11. RESPONSIVIDADE
+===================================== */
+
+@media (max-width: 768px) {
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .menu-hero h1 {
+        font-size: 30px;
+    }
+
+    .pizza-image {
+        height: 190px;
+    }
+
+    .cadastro-card {
+        padding: 25px;
+    }
+
+    .menu .nav-link {
+        margin-left: 0;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .section-title {
+        font-size: 25px;
+    }
+
+    .cadastro-container {
+        padding: 35px 20px;
+    }
+
+    .cadastro-header h1 {
+        font-size: 28px;
+    }
+
+    .hero {
+        padding: 60px 15px;
+    }
+}
