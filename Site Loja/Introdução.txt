@@ -1,0 +1,7 @@
+Introdução
+
+O projeto consiste no desenvolvimento de um site de uma loja virtual de moda, criado com o objetivo de apresentar produtos e proporcionar uma experiência de navegação simples e agradável aos usuários.
+
+O site possui um menu de categorias, uma área de destaque para novidades e promoções, uma seção dedicada à apresentação de produtos, com opções de tamanhos, cores e preços, além de um rodapé com redes sociais e informações de suporte.
+
+Para o desenvolvimento, foram utilizadas as tecnologias HTML, CSS e Bootstrap, permitindo organizar os elementos da página e criar um design moderno, organizado e adaptável a diferentes dispositivos.
